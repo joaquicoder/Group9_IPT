@@ -1,0 +1,19 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+}
+
+/* TO DO:
+   1. header: display flex, space between the logo and the nav
+   2. nav a: remove the underline, add :hover with a transition
+   3. #hero: background-image, background-size: cover
+   4. #gallery: display grid with 3 columns and a gap
+   5. .card: padding, border-radius, box-shadow
+   6. table: border-collapse, padding, tr:hover
+   7. @media (max-width: 600px): 1 column, stacked nav
+*/
