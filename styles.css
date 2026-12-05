@@ -26,6 +26,7 @@ header {
   padding: 0.8vw;
   position: sticky;
   top: 0;
+  z-index: 2;
 }
 
 .logo {
@@ -153,6 +154,7 @@ button {
   margin: 100px auto;
   overflow-x: auto;
   margin-top: -0.5em;
+
 }
 
 .group {
@@ -197,6 +199,92 @@ button {
   to {
     translate: -100%;
   }
+}
+
+.shop{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.phrase{
+  font-size: 1.5rem;
+  margin-left: 50px;
+}
+
+.price{
+  border: black solid 2px;
+  border-radius: 20px;
+  height: 350px;
+  width: 500px;
+  align-items: center;
+  justify-content: center;
+}
+
+.var{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.var button{
+  height: 80px;
+  width: 170px;
+  border-radius: 15px;
+}
+
+.edi{
+  font-size: 1.5rem;
+  margin-left: 50px;
+  
+}
+
+.list{
+  border: black solid 2px;
+  border-radius: 20px;
+  height: 350px;
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.list h2{
+  text-align: center;
+  font-size: 1.7rem;
+}
+
+.content{
+
+}
+
+.bottom{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: auto;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.reserve{
+  height: 80px;
+  width: 450px;
+  font-size: 2rem;
+  border-radius: 15px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 15px;
+}
+
+.total{
+  text-align: center;
+  margin: 0;
 }
 
 footer {
