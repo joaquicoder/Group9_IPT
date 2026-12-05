@@ -6,6 +6,207 @@ body {
   margin: 0;
   font-family: Arial, sans-serif;
   font-size: 1rem;
+  background-color: whitesmoke;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section,
+#gallerytitle,
+footer {
+  scroll-margin-top: 13vw;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  background-color: black;
+  padding: 0.8vw;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  color: white;
+  margin-left: 2vw;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  margin-top: 0.78125vw;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+button {
+  margin-right: 2vw;
+}
+
+#hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 9vw;
+  gap: 3rem;
+  width: 90%;
+}
+
+#hero-text {
+  display: flex;
+  flex-direction: column;
+}
+
+#hero,
+#about {
+  max-width: 900px;
+  width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#about {
+  margin-top: 20vw;
+  margin-bottom: 15vw;
+}
+
+#about h2 {
+  font-size: 38px;
+  text-align: left;
+}
+
+#about p {
+  font-size: 20px;
+  text-align: justify;
+}
+
+#gallerytitle {
+  text-align: center;
+  font-size: 32px;
+  margin-top: 18vw;
+}
+
+#gallery {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: auto auto;
+  grid-template-areas:
+    "left-top    image right-top"
+    "left-bottom image right-bottom";
+  gap: 2rem;
+  align-items: center;
+  margin: 0 auto;
+  padding: 2rem;
+  max-width: 1200px;
+  margin-top: -3rem;
+}
+
+.left-top {
+  grid-area: left-top;
+}
+
+.left-bottom {
+  grid-area: left-bottom;
+}
+
+.right-top {
+  grid-area: right-top;
+}
+
+.right-bottom {
+  grid-area: right-bottom;
+}
+
+#gallery .card {
+  border: 2px solid #00a8e8;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.center-img {
+  grid-area: image;
+  height: 100%;
+}
+
+.center-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.carousel-phrase {
+  top: -10em;
+  margin-left: 5vw;
+}
+
+.carousel {
+  display: flex;
+  width: 90%;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  margin: 100px auto;
+  overflow-x: auto;
+  margin-top: -0.5em;
+}
+
+.group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+  animation: spin 18s infinite linear;
+  padding-right: 1em;
+  cursor: pointer;
+}
+
+.carousel:hover .group {
+  animation-play-state: paused;
+}
+
+.carousel:focus-within .group {
+  animation-play-state: none;
+}
+
+.carousel .card {
+  flex: 0 0 12em;
+  height: 5em;
+  width: 1vw;
+  background-color: cornflowerblue;
+  font-size: 3rem;
+  border-radius: 1rem;
+  text-align: center;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  align-content: center;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes spin {
+  from {
+    translate: 0;
+  }
+
+  to {
+    translate: -100%;
+  }
+}
+
+footer {
+  background-color: black;
+  height: 10vw;
+  bottom: 0;
+}
+
+footer p {
+  margin: 0;
 }
 
 /* TO DO:
