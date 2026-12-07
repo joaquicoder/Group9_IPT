@@ -52,7 +52,7 @@ document.querySelectorAll("#nav-menu a").forEach(link => {
 
 
 const sections = document.querySelectorAll(
-  "#hero, #about, #gallery, #table, #faq"
+  "#hero, #about, #gallery, #security, #faq"
 );
 
 const navLinks = document.querySelectorAll("nav ul li a");
@@ -81,3 +81,21 @@ const observer = new IntersectionObserver((entries) => {
 sections.forEach(section => {
   observer.observe(section);
 });
+
+function change1() {
+    document.getElementById("change1").textContent = "Standard Edition";
+    document.getElementById("finish1").textContent = "100$";
+}
+
+function change2() {
+    document.getElementById("change1").textContent = "Premium Edition";
+    document.getElementById("finish1").textContent = "500$";
+}
+
+function change3() {
+    document.getElementById("change3").textContent = "Black Variation";
+}
+
+function change4() {
+    document.getElementById("change3").textContent = "Silver Variation";
+}
