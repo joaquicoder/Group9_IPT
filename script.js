@@ -99,3 +99,11 @@ function change3() {
 function change4() {
     document.getElementById("change3").textContent = "Silver Variation";
 }
+
+
+const questions = document.querySelectorAll('.question')
+questions.forEach(function (question){
+  question.addEventListener('click', function (){
+    question.classList.toggle('open')
+  })
+})
