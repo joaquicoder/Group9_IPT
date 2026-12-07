@@ -5,7 +5,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_forward,donut_large,fingerprint,mobile_theft,battery_charging_full,add" />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_forward,donut_large,fingerprint,mobile_theft,battery_charging_full,add" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
   <title>Sable-X</title>
   <link rel="stylesheet" href="styles.css" />
@@ -24,43 +25,42 @@
       - Content & QA: Edril Clarence J. Medina
   -->
 
-<!--HEADER NAVIGATION-->
-<header>
-  <div class="brand">
-    <img class="logo" src="images/logo.png" alt="Logo Sable-X">
-    <p class="name">Sable-X</p>
-  </div>
+  <!--HEADER NAVIGATION-->
+  <header>
+    <div class="brand">
+      <img class="logo" src="images/logo.png" alt="Logo Sable-X">
+      <p class="name"><a id="logo" href="#hero">Sable-X</a></p>
+    </div>
 
-  <nav id="nav-menu">
-    <ul>
-      <li><a href="#hero">Home</a></li>
-      <li><a href="#about">Hardware</a></li>
-      <li><a href="#gallery">AI Capabilities</a></li>
-      <li><a href="#security">Security</a></li>
-      <li><a href="#faq">FAQ</a></li>
-    </ul>
-  </nav>
+    <nav id="nav-menu">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">Hardware</a></li>
+        <li><a href="#gallery">AI Capabilities</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
 
-  <a href="#table"><button class="shopnow">
-    Shop Now
-  </button></a>
+    <a href="#table"><button class="shopnow">
+        Shop Now
+      </button></a>
 
-  <button class="burger" id="burger" aria-label="Toggle navigation"
-          aria-expanded="false" aria-controls="nav-menu">
-    <span></span>
-    <span></span>
-    <span></span>
-  </button>
-</header>
+    <button class="burger" id="burger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
   <main>
     <!--HERO SECTION-->
     <section id="hero">
       <div class="hero-cont">
         <img src="images/HeroImage.png" alt="Sable-X Smart Wallet">
         <div class="hero-text">
-        <h1>The Smart Wallet Built for Everyday Life</h1>
-        <p>Keep your cards and cash safe with fingerprint unlock and built-in expense tracking.</p>
-        <a href="#about"><button class="learn">Learn More</button></a>
+          <h1>The Smart Wallet Built for Everyday Life</h1>
+          <p>Keep your cards and cash safe with fingerprint unlock and built-in expense tracking.</p>
+          <a href="#about"><button class="learn">Learn More</button></a>
         </div>
       </div>
     </section>
@@ -69,7 +69,15 @@
     <section id="about">
       <h2>About Sable-X</h2>
 
-      <p><strong>Sable-X is a slim smart wallet made from durable carbon fiber and titanium. It holds up to 8 cards and folded bills while keeping your info safe with RFID protection. You can also check your daily spending right on the built-in OLED screen.</strong></p>
+      <p>
+        <strong>Sable-X</strong> is a slim smart wallet made from
+        durable carbon fiber and titanium. It holds up to 8 cards
+        and folded bills while keeping your information safe with
+        <em>RFID protection</em>.
+
+        You can also check your daily spending right on the
+        built-in<mark>OLED screen</mark>.
+      </p>
     </section>
 
     <!--GALLERY SECTION!-->
@@ -90,7 +98,7 @@
       <div class="center-img"><img src="images/Capabilites.png" alt="Sable-X OLED Display"></div>
 
       <div class="gall right-top">
-        <span class="material-symbols-outlined icon">mobile_theft</span>     
+        <span class="material-symbols-outlined icon">mobile_theft</span>
         <h3>Anti-Theft Alerts</h3>
         <p>Sends an alert to your phone if you accidentally leave your wallet behind.</p>
       </div>
@@ -102,7 +110,7 @@
       </div>
     </section>
 
-  <!--SECURITY SECTION-->
+    <!--SECURITY SECTION-->
     <Section id="security">
       <h2 class="carousel-phrase">Your Wallet. Your Fortress.</h2>
       <div class="carousel swiper">
@@ -112,8 +120,8 @@
               <a href="#" class="card-link">
                 <img src="images/security-biometric.png" alt="Biometrics" class="card-image">
                 <p class="badge biometrics">Biometrics</p>
-                <h2 class="card-title">Unlock your wallet using fingerprint 
-                  recognition or facial authentication. Advanced biometric 
+                <h2 class="card-title">Unlock your wallet using fingerprint
+                  recognition or facial authentication. Advanced biometric
                   technology ensures that only authorized users can access your wallet.
                 </h2>
                 <button class="card-button material-symbols-outlined">arrow_forward</button>
@@ -123,9 +131,9 @@
               <a href="#" class="card-link">
                 <img src="images/security-antitheft.png" alt="Detection" class="card-image">
                 <p class="badge detection">Detection</p>
-                <h2 class="card-title">Detect suspicious movements and 
-                  unauthorized handling through intelligent sensors. 
-                  Receive instant alerts on your connected smartphone 
+                <h2 class="card-title">Detect suspicious movements and
+                  unauthorized handling through intelligent sensors.
+                  Receive instant alerts on your connected smartphone
                   whenever potential theft is detected.
                 </h2>
                 <button class="card-button material-symbols-outlined">arrow_forward</button>
@@ -135,9 +143,9 @@
               <a href="#" class="card-link">
                 <img src="images/security-rfid.png" alt="RFID" class="card-image">
                 <p class="badge rfid">RFID</p>
-                <h2 class="card-title">Protect your credit cards and personal 
-                  information from unauthorized wireless scanning with 
-                  built-in RFID-blocking technology. 
+                <h2 class="card-title">Protect your credit cards and personal
+                  information from unauthorized wireless scanning with
+                  built-in RFID-blocking technology.
                 </h2>
                 <button class="card-button material-symbols-outlined">arrow_forward</button>
               </a>
@@ -146,9 +154,9 @@
               <a href="#" class="card-link">
                 <img src="images/security-tracking.png" alt="Tracking" class="card-image">
                 <p class="badge tracking">Tracking</p>
-                <h2 class="card-title">Keep track of your wallet through 
-                  your connected smartphone. Locate your wallet's last 
-                  known position and receive notifications when it moves 
+                <h2 class="card-title">Keep track of your wallet through
+                  your connected smartphone. Locate your wallet's last
+                  known position and receive notifications when it moves
                   beyond your permitted range.
                 </h2>
                 <button class="card-button material-symbols-outlined">arrow_forward</button>
@@ -159,7 +167,7 @@
                 <img src="images/security-tamper.png" alt="Tamper" class="card-image">
                 <p class="badge tamper">Tamper</p>
                 <h2 class="card-title">Stay protected against unauthorized
-                  attempts to open or manipulate your wallet. Integrated 
+                  attempts to open or manipulate your wallet. Integrated
                   sensors detect suspicious tampering and immediately notify the owner.
                 </h2>
                 <button class="card-button material-symbols-outlined">arrow_forward</button>
@@ -176,79 +184,81 @@
 
     <!--TABLE SECTION-->
     <section id="table" class="tble">
-      <h2 class = "phrase">Price List</h2>
+      <h2 class="phrase">Price List</h2>
       <p class="prefer">Select your preferred edition and variation.</p>
       <div class="price-cont">
-      <div class="order-list">
-        <h2>Edition</h2>
-        <div class="edition">
-        <button onclick="change1()" class="order-ed">Standard</button>
-        <button onclick="change2()" class="order-ed">Premium</button>
+        <div class="order-list">
+          <h2>Edition</h2>
+          <div class="edition">
+            <button onclick="change1()" class="order-ed">Standard</button>
+            <button onclick="change2()" class="order-ed">Premium</button>
+          </div>
+          <h2>Variation</h2>
+          <div class="var">
+            <button onclick="change3()" class="order-var">Black</button>
+            <button onclick="change4()" class="order-var">Silver</button>
+          </div>
         </div>
-        <h2>Variation</h2>
-        <div class="var">
-        <button onclick="change3()" class="order-var">Black</button>
-        <button onclick="change4()" class="order-var">Silver</button>
+        <div class="order-sum">
+          <h2 class="mid">Order Summary</h2>
+          <div class="sum-list">
+            <h2 class="left">Selected Edition</h2>
+            <p id="change1" class="left-small">Edition</p>
+            <h2 class="left">Selected Variation</h2>
+            <p id="change3" class="left-small">Variation</p>
+          </div>
+          <div class="sum-btn">
+            <p id="finish1" class="finish1">Total</p>
+            <button class="finish">Buy/Reserve Now</button>
+          </div>
         </div>
-      </div>
-      <div class="order-sum">
-        <h2 class="mid">Order Summary</h2>
-      <div class="sum-list">
-        <h2 class="left">Selected Edition</h2>
-        <p id="change1" class="left-small">Edition</p>
-        <h2 class="left">Selected Variation</h2>
-        <p id="change3" class="left-small">Variation</p>
-      </div>
-      <div class="sum-btn">
-        <p id="finish1" class="finish1">Total</p>
-        <button class="finish">Buy/Reserve Now</button>
-      </div>
-      </div>
       </div>
 
-  <div class="table-cont">
-    <table border="1"><caption class="cap">Fair Pricing</caption>
-    <thead>
-        <tr>
-            <th>No.</th>
-            <th>Product</th>
-            <th>Edition</th>
-            <th>Variation</th>
-            <th>Price</th>
-        </tr>
-    </thead>
+      <div class="table-cont">
+        <table border="1">
+          <caption class="cap">Fair Pricing</caption>
+          <thead>
+            <tr>
+              <th>No.</th>
+              <th>Product</th>
+              <th>Edition</th>
+              <th>Variation</th>
+              <th>Price</th>
+            </tr>
+          </thead>
 
-    <tbody>
-        <tr>
-            <td>001</td>
-            <td>Sable-X</td>
-            <td>Standard</td>
-            <td>Black</td>
-            <td>3,999</td>
-        </tr>
-        <tr>
-            <td>002</td>
-            <td>Sable-X</td>
-            <td>Standard</td>
-            <td>Silver</td>
-            <td>3,999</td>
-        </tr>
-        <tr>
-            <td>003</td>
-            <td>Sable-X</td>
-            <td>Premium</td>
-            <td>Black</td>
-            <td>5,499</td>
-        </tr>
-        <tr>
-            <td>004</td>
-            <td>Sable-X</td>
-            <td>Premium</td>
-            <td>Silver</td>
-            <td>5,499</td>
-        </tr>
-      </table>
-    </div>
+          <tbody>
+            <tr>
+              <td>001</td>
+              <td>Sable-X</td>
+              <td>Standard</td>
+              <td>Black</td>
+              <td>₱3,999</td>
+            </tr>
+            <tr>
+              <td>002</td>
+              <td>Sable-X</td>
+              <td>Standard</td>
+              <td>Silver</td>
+              <td>₱3,999</td>
+            </tr>
+            <tr>
+              <td>003</td>
+              <td>Sable-X</td>
+              <td>Premium</td>
+              <td>Black</td>
+              <td>₱5,499</td>
+            </tr>
+            <tr>
+              <td>004</td>
+              <td>Sable-X</td>
+              <td>Premium</td>
+              <td>Silver</td>
+              <td>₱5,499</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
     <!--FAQ SECTION-->
@@ -261,8 +271,8 @@
             <span class="icn"><span class="material-symbols-outlined">add</span></span>
           </div>
           <div class="answer">
-            <span>Sable-X™ is an AI-powered smart wallet designed to 
-              combine modern wallet functionality with intelligent security, 
+            <span>Sable-X™ is an AI-powered smart wallet designed to
+              combine modern wallet functionality with intelligent security,
               tracking, and expense management features.</span>
           </div>
         </li>
@@ -272,8 +282,8 @@
             <span class="icn"><span class="material-symbols-outlined">add</span></span>
           </div>
           <div class="answer">
-            <span>A compatible smartphone is needed to access connected 
-              features such as notifications, tracking, and expense 
+            <span>A compatible smartphone is needed to access connected
+              features such as notifications, tracking, and expense
               monitoring.</span>
           </div>
         </li>
@@ -284,8 +294,8 @@
           </div>
           <div class="answer">
             <span>Absolutely! Sable-X™ is designed for everyday convenience,
-               helping users keep their belongings secure while managing 
-               their financial activities more efficiently.</span>
+              helping users keep their belongings secure while managing
+              their financial activities more efficiently.</span>
           </div>
         </li>
         <li>
@@ -294,7 +304,7 @@
             <span class="icn"><span class="material-symbols-outlined">add</span></span>
           </div>
           <div class="answer">
-            <span>Sable-X™ is designed with security-focused features, 
+            <span>Sable-X™ is designed with security-focused features,
               including biometric authentication and RFID protection,
               to help protect your wallet and sensitive information.</span>
           </div>
@@ -330,8 +340,10 @@
           <ul>
             <li><a href="#hero">Home</a></li>
             <li><a href="#about">Hardware</a></li>
-            <li><a href="#gallery">Ai Capabilities</a></li>
+            <li><a href="#gallery">AI Capabilities</a></li>
             <li><a href="#security">Security</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Radio-frequency_identification" target="_blank"
+                rel="noopener noreferrer">RFID Protection</a></li>
           </ul>
         </div>
         <div class="foot-col">
@@ -348,7 +360,8 @@
     </div>
   </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
-<script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
 </body>
+
 </html>
