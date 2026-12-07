@@ -5,12 +5,16 @@
 }
 
 body {
+  min-height: 100vh;
   margin: 0;
   font-family: Arial, sans-serif;
   font-size: 1rem;
   background-image: url("images/light.jpg");
   justify-content: center;
   align-items: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
 }
 
 html {
@@ -31,7 +35,7 @@ header {
   align-items: center;
   justify-content: space-between;
   background-color: black;
-  padding: 0.8vw;
+  padding: 10px 3%;
   position: sticky;
   top: 0;
   z-index: 9999;
@@ -39,10 +43,16 @@ header {
   box-sizing: border-box;
 }
 
-.logo{
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
   height: 50px;
   width: 50px;
-  display: block;
+  object-fit: contain;
 }
 
 .name {
@@ -53,40 +63,36 @@ nav {
   flex: 1;
   display: flex;
   justify-content: center;
-  
 }
 
 nav ul {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 30px;
-    list-style: none;
-    padding: 0;
-    margin: 0;
-}
-
-nav ul li{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
   list-style: none;
-  display: inline-block;
+  padding: 0;
+  margin: 0;
 }
 
 nav ul li a {
   position: relative;
   text-decoration: none;
-  color: #fff;
+  color: white;
   font-size: 15px;
-  padding: 0 15px;
+  padding: 0 10px;
   text-transform: capitalize;
+}
 
+nav ul li a.active::after {
+    width: 100%;
 }
 
 nav ul li a::after {
     content: "";
     position: absolute;
-    top: 20px;
+    bottom: -8px;
     left: 0;
-    bottom: 0;
     width: 0;
     height: 2px;
     background: #fff;
@@ -97,57 +103,133 @@ nav ul li a:hover::after {
     width: 100%;
 }
 
-body:has(#hero:target) nav ul li a[href="#hero"]::after,
-body:has(#about:target) nav ul li a[href="#about"]::after,
-body:has(#gallery:target) nav ul li a[href="#gallery"]::after,
-body:has(#table:target) nav ul li a[href="#table"]::after,
-body:has(#faq:target) nav ul li a[href="#faq"]::after {
-    width: 100%;
-}
-
 .shopnow {
-  margin-right: 2vw;
   height: 45px;
   width: 90px;
   border-radius: 15px;
+  cursor: pointer;
 }
+
+.burger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.burger span {
+  display: block;
+  width: 27px;
+  height: 3px;
+  background: white;
+  margin: 5px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+@media screen and (max-width: 768px) {
+
+  header {
+    padding: 10px 5%;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: black;
+    padding: 20px 0;
+  }
+
+  nav.active {
+    display: flex;
+    flex-direction: column;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  nav ul li a {
+    font-size: 16px;
+  }
+
+  .shopnow {
+    margin-left: auto;
+    margin-right: 15px;
+    height: 38px;
+    width: 80px;
+  }
+
+  .burger {
+    display: block;
+  }
+
+  .burger.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+
+  .burger.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .burger.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+}
+
 
 /*FOR HERO*/
 
-#hero {
+.hero-cont{
+  height: 600px;
+  padding: 20px;
+  margin-left: 40px;
+  margin-right: 40px;
   display: flex;
-  justify-content: center;
+  flex-direction: row-reverse;
+  justify-content: space-between;
   align-items: center;
-  gap: 4rem;
-  width: 90%;
-  max-width: 1400px;
-  margin: 5rem auto;
-  box-sizing: border-box;
+ 
 }
 
-#hero img {
-    width: 80%;
-    max-width: 750px;
-    height: auto;
-    object-fit: contain;
-    display: block;
+.hero-cont img{
+  width: 100%;
+  height: 500px;
+  filter: drop-shadow(10px 10px 10px rgba(0, 0 , 0, 0.8));
 }
 
-#hero-text {
-  display: flex;
-  flex-direction: column;
-  width: 50%;
-  max-width: 450px;
+.hero-text{
+  width: 80%;
 }
 
-#hero-text h1{
-  line-height: 1.15;
-  margin-bottom: 15px;
+.hero-text h1{
+  font-size: 3.3rem;
+  margin-bottom: 8px;
+  color: #00a8e8;
 }
 
-#hero-text p{
-  font-size: 10px;
-  line-height: 1.0;
+.hero-text p{
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+}
+
+.learn{
+  padding: 1em 2.1em 1.1em;
+  border-radius: 4px;
+  margin: 8px;
+  border: none;
+  background-color: black;
+  color: white;
+  font-weight: 800;
+  font-size: 0.85em;
+  text-transform: uppercase;
+  text-align: center;
+  box-shadow: 0em -0.2rem 0em #f5f5dc inset;
 }
 
 /*FOR ABOUT*/
@@ -206,7 +288,7 @@ body:has(#faq:target) nav ul li a[href="#faq"]::after {
 .left-top, .left-bottom, .right-top, .right-bottom{
   width: 100%;
   max-width: 300px;
-  min-height: 200px;
+  min-height: 220px;
   height: auto;
   box-sizing: border-box;
   overflow: hidden;
@@ -230,20 +312,24 @@ body:has(#faq:target) nav ul li a[href="#faq"]::after {
 }
 
 #gallery .gall {
-  border: 2px solid #00a8e8;
+  border-radius: 5px;
+  background-color: #2B2B2B ;
+  border: solid #777777;
   padding: 1rem;
-  text-align: center;
   height: auto;
   overflow: hidden;
   box-sizing: border-box;
+  text-align: justify;
+  color: #fff;
 }
 
-#gallery img{
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  display: block;
-  margin: auto;
+#gallery .icon{
+  font-size: 50px;
+  background-color: #68EEF7;
+  color: #000;
+  padding: 0.4rem;
+  border-radius:10px;
+  margin-bottom: 10px;
 }
 
 #gallery h3{
@@ -500,6 +586,140 @@ footer {
 footer p {
   margin: 0;
 }
+
+
+/*FOR MEDIA QUERIES*/
+
+@media (max-width: 884px){
+  .hero-cont{
+    margin-top: 10px;
+    flex-direction: column;
+  }
+  .hero-text{
+    width: 100%;
+    text-align: center;
+  }
+  .hero-text h1{
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 678px){
+  .hero-text h1{
+    font-size: 2rem;
+  }
+}
+
+@media  screen and (max-width: 768px) {
+  .card-wrapper{
+    margin: 0 10px 25px;
+  }
+
+  .card-wrapper .swiper-slide-button{
+    display: none;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+
+  #gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+    grid-template-areas:
+      "left-top right-top"
+      "image image"
+      "left-bottom right-bottom";
+
+    gap: 25px;
+    width: 90%;
+    padding: 30px 0;
+  }
+
+  #gallery .gall {
+    width: 100%;
+    max-width: none;
+    min-height: 200px;
+  }
+
+  .center-img {
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+  }
+
+  .center-img img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+}
+
+@media screen and (max-width: 767px) {
+
+  #gallerytitle {
+    font-size: clamp(24px, 6vw, 32px);
+    text-align: center;
+    margin: 20px 0;
+  }
+
+  #gallery {
+    display: grid;
+
+    grid-template-columns: 1fr;
+
+    grid-template-rows: auto;
+
+    grid-template-areas:
+      "image"
+      "left-top"
+      "right-top"
+      "left-bottom"
+      "right-bottom";
+
+    gap: 20px;
+
+    width: 90%;
+    max-width: 500px;
+    padding: 20px 0;
+    margin: 0 auto;
+  }
+
+  #gallery .gall {
+    width: 100%;
+    max-width: none;
+    min-height: auto;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  #gallery .icon {
+    font-size: 40px;
+  }
+
+  #gallery h3 {
+    font-size: 20px;
+  }
+
+  #gallery p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .center-img {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  .center-img img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+}
+
 
 /* TO DO:
    1. header: display flex, space between the logo and the nav

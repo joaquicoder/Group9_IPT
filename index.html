@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_forward" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_forward,donut_large,fingerprint,mobile_theft,battery_charging_full" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
   <title>Sable-X</title>
   <link rel="stylesheet" href="styles.css" />
@@ -22,28 +22,42 @@
       - Layout Engineer: Joaqui Miguel L. Sereno
       - Content & QA: Edril Clarence J. Medina
   -->
-
-  <header>
-    <img class = "logo" src="images/logo.png" alt="Logo Sable-X">
+<header>
+  <div class="brand">
+    <img class="logo" src="images/logo.png" alt="Logo Sable-X">
     <p class="name">Sable-X</p>
-    <nav>
-      <ul>
+  </div>
+
+  <nav id="nav-menu">
+    <ul>
       <li><a href="#hero">Home</a></li>
       <li><a href="#about">Hardware</a></li>
       <li><a href="#gallery">AI Capabilities</a></li>
       <li><a href="#table">Security</a></li>
       <li><a href="#faq">FAQ</a></li>
-      </ul>
-    </nav>
-    <button class="shopnow" href="#buy">Shop Now</button>
-  </header>
+    </ul>
+  </nav>
 
+  <button class="shopnow" onclick="location.href='#buy'">
+    Shop Now
+  </button>
+
+  <button class="burger" id="burger" aria-label="Toggle navigation"
+          aria-expanded="false" aria-controls="nav-menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</header>
   <main>
     <section id="hero">
-      <img src="images/HeroImage.png" alt="Sable-X Smart Wallet">
-      <div id="hero-text">
+      <div class="hero-cont">
+        <img src="images/HeroImage.png" alt="Sable-X Smart Wallet">
+        <div class="hero-text">
         <h1>The Smart Wallet Built for Everyday Life</h1>
         <p>Keep your cards and cash safe with fingerprint unlock and built-in expense tracking.</p>
+        <button class="learn">Learn More</button>
+        </div>
       </div>
     </section>
 
@@ -53,35 +67,36 @@
       <p><strong>Sable-X is a slim smart wallet made from durable carbon fiber and titanium. It holds up to 8 cards and folded bills while keeping your info safe with RFID protection. You can also check your daily spending right on the built-in OLED screen.</strong></p>
     </section>
 
-    <h2 id="gallerytitle">AI Capabilities</h2>
+    <h2 id="gallerytitle">Why Choose Sable-X?</h2>
     <section id="gallery">
       <div class="gall left-top">
-        <img src="images/image_35cc63cc.jpg" alt="Fingerprint Sensor" />
+        <span class="material-symbols-outlined icon">fingerprint</span>
         <h3>Fingerprint Lock</h3>
         <p>Unlocks in less than a second with just your touch.</p>
       </div>
 
       <div class="gall left-bottom">
-        <img src="images/image_9731fa03.jpg" alt="Built-in OLED Screen" />
+        <span class="material-symbols-outlined icon">donut_large</span>
         <h3>Built-in OLED Screen</h3>
         <p>Check your balance and expenses without opening your phone.</p>
       </div>
 
-      <div class="center-img"><img src="images/image_9731fa03.jpg" alt="Sable-X OLED Display"></div>
+      <div class="center-img"><img src="images/Capabilites.png" alt="Sable-X OLED Display"></div>
 
       <div class="gall right-top">
-        <img src="images/image_aa79d212.jpg" alt="Anti-Theft Alerts" />
+        <span class="material-symbols-outlined icon">mobile_theft</span>     
         <h3>Anti-Theft Alerts</h3>
         <p>Sends an alert to your phone if you accidentally leave your wallet behind.</p>
       </div>
 
       <div class="gall right-bottom">
-        <img src="images/image_aa79d212.jpg" alt="Long Battery Life" />
+        <span class="material-symbols-outlined icon">battery_charging_full</span>
         <h3>Long Battery Life</h3>
         <p>Lasts up to 30 days on a single USB-C charge.</p>
       </div>
     </section>
 
+  <Section id="table">
     <h2 class="carousel-phrase">Catchy Phrase</h2>
     <div class="carousel swiper">
       <div class="card-wrapper">
@@ -148,6 +163,7 @@
         <div class="swiper-slide-button swiper-button-next"></div>
       </div>
     </div>
+  </Section>
 
     <section id="buy">
       <h2 class = "phrase">Price List</h2>
