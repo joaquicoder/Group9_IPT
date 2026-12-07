@@ -6,11 +6,12 @@ body {
   margin: 0;
   font-family: Arial, sans-serif;
   font-size: 1rem;
-  background-color: whitesmoke;
+  background-image: url("images/light.jpg");
 }
 
 html {
   scroll-behavior: smooth;
+    overflow-x: hidden;
 }
 
 section,
@@ -19,93 +20,192 @@ footer {
   scroll-margin-top: 13vw;
 }
 
+/*FOR HEADER*/
+
 header {
   display: flex;
+  align-items: center;
   justify-content: space-between;
   background-color: black;
   padding: 0.8vw;
   position: sticky;
   top: 0;
-  z-index: 2;
+  z-index: 9999;
+  width: 100%;
+  box-sizing: border-box;
 }
 
-.logo {
+.logo{
+  height: 50px;
+  width: 50px;
+  display: block;
+}
+
+.name {
   color: white;
-  margin-left: 2vw;
 }
 
 nav {
+  flex: 1;
   display: flex;
   justify-content: center;
-  gap: 5rem;
-  margin-top: 0.78125vw;
+  
 }
 
-a {
+nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li{
+  list-style: none;
+  display: inline-block;
+}
+
+nav ul li a {
+  position: relative;
   text-decoration: none;
-  color: white;
+  color: #fff;
+  font-size: 15px;
+  padding: 0 15px;
+  text-transform: capitalize;
+
 }
 
-button {
-  margin-right: 2vw;
+nav ul li a::after {
+    content: "";
+    position: absolute;
+    top: 20px;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: #fff;
+    transition: width 0.3s ease;
 }
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+body:has(#hero:target) nav ul li a[href="#hero"]::after,
+body:has(#about:target) nav ul li a[href="#about"]::after,
+body:has(#gallery:target) nav ul li a[href="#gallery"]::after,
+body:has(#table:target) nav ul li a[href="#table"]::after,
+body:has(#faq:target) nav ul li a[href="#faq"]::after {
+    width: 100%;
+}
+
+.shopnow {
+  margin-right: 2vw;
+  height: 45px;
+  width: 90px;
+  border-radius: 15px;
+}
+
+/*FOR HERO*/
 
 #hero {
   display: flex;
   justify-content: center;
   align-items: center;
-  margin-top: 9vw;
-  gap: 3rem;
+  gap: 4rem;
   width: 90%;
+  max-width: 1400px;
+  margin: 5rem auto;
+  box-sizing: border-box;
+}
+
+#hero img {
+    width: 80%;
+    max-width: 750px;
+    height: auto;
+    object-fit: contain;
+    display: block;
 }
 
 #hero-text {
   display: flex;
   flex-direction: column;
+  width: 50%;
+  max-width: 450px;
 }
 
-#hero,
-#about {
-  max-width: 900px;
-  width: 90%;
-  margin-left: auto;
-  margin-right: auto;
+#hero-text h1{
+  line-height: 1.15;
+  margin-bottom: 15px;
 }
 
+#hero-text p{
+  font-size: 10px;
+  line-height: 1.0;
+}
+
+/*FOR ABOUT*/
+
 #about {
-  margin-top: 20vw;
-  margin-bottom: 15vw;
+  width: 80%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 100px 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
 }
 
 #about h2 {
-  font-size: 38px;
-  text-align: left;
+  font-size: 40px;
+  margin-bottom: 25px;
 }
 
 #about p {
+  max-width: 850px;
   font-size: 20px;
-  text-align: justify;
+  line-height: 1.7;
+  text-align: center;
 }
+
+/*FOR GALLERY*/
 
 #gallerytitle {
   text-align: center;
   font-size: 32px;
-  margin-top: 18vw;
+
 }
 
 #gallery {
   display: grid;
-  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-columns: 300px minmax(0, 1fr) 300px;
   grid-template-rows: auto auto;
   grid-template-areas:
     "left-top    image right-top"
     "left-bottom image right-bottom";
   gap: 2rem;
   align-items: center;
+  justify-content: center;
+  width: 90%;
+  max-width: 1700px;
   margin: 0 auto;
-  padding: 2rem;
-  max-width: 1200px;
-  margin-top: -3rem;
+  padding: 2rem 0;
+  box-sizing: border-box;
+}
+
+
+.left-top, .left-bottom, .right-top, .right-bottom{
+  width: 100%;
+  max-width: 300px;
+  min-height: 200px;
+  height: auto;
+  box-sizing: border-box;
+  overflow: hidden;
 }
 
 .left-top {
@@ -114,6 +214,7 @@ button {
 
 .left-bottom {
   grid-area: left-bottom;
+
 }
 
 .right-top {
@@ -126,13 +227,37 @@ button {
 
 #gallery .card {
   border: 2px solid #00a8e8;
-  padding: 1.5rem;
+  padding: 1rem;
   text-align: center;
+  height: auto;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+#gallery img{
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  margin: auto;
+}
+
+#gallery h3{
+  margin: 10px 0;
+}
+
+#gallery p{
+  margin: 5px 0;
 }
 
 .center-img {
-  grid-area: image;
-  height: 100%;
+ grid-area: image;
+ width: 100%;
+ max-width: 800px;
+ height: auto;
+ display: block;
+ justify-self: center;
+ align-self: center;
 }
 
 .center-img img {
@@ -142,64 +267,46 @@ button {
   display: block;
 }
 
-.carousel-phrase {
-  top: -10em;
-  margin-left: 5vw;
-}
+/*FOR CAROUSEL*/
 
 .carousel {
-  display: flex;
-  width: 90%;
-  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
-  margin: 100px auto;
-  overflow-x: auto;
-  margin-top: -0.5em;
-
+    width: 90%;
+    margin: 100px auto;
+    display: flex;
+    overflow-x: auto;
 }
 
-.group {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 1em;
-  animation: spin 18s infinite linear;
-  padding-right: 1em;
-  cursor: pointer;
-}
-
-.carousel:hover .group {
-  animation-play-state: paused;
-}
-
-.carousel:focus-within .group {
-  animation-play-state: none;
-}
-
-.carousel .card {
-  flex: 0 0 12em;
-  height: 5em;
-  width: 1vw;
-  background-color: cornflowerblue;
-  font-size: 3rem;
-  border-radius: 1rem;
-  text-align: center;
-  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
-  align-content: center;
-}
-
-.carousel::-webkit-scrollbar {
+.carousel::-webkit-scrollbar{
   display: none;
 }
 
-@keyframes spin {
-  from {
-    translate: 0;
-  }
-
-  to {
-    translate: -100%;
-  }
+.group {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 1em;
+    animation: spin 15s infinite linear;
+    padding-right: 1em;
 }
+
+.scroll {
+    flex: 0 0 10em;
+    height: 7em;
+    padding: 1em;
+    background-color: cornflowerblue;
+    font-size: 3em;
+    border-radius: .2em;
+    text-align: center;
+    align-content: center;
+    box-sizing: border-box;
+}
+
+@keyframes spin {
+  from {translate: 0;}
+  to {translate: -100%;}
+}
+
+/*FOR TABLE*/
 
 .shop{
   display: flex;
@@ -259,10 +366,6 @@ button {
   font-size: 1.7rem;
 }
 
-.content{
-
-}
-
 .bottom{
   display: flex;
   justify-content: center;
@@ -286,6 +389,8 @@ button {
   text-align: center;
   margin: 0;
 }
+
+/*FOR FOOTER*/
 
 footer {
   background-color: black;
