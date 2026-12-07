@@ -4,6 +4,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_forward" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
   <title>Sable-X</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -53,13 +55,13 @@
 
     <h2 id="gallerytitle">AI Capabilities</h2>
     <section id="gallery">
-      <div class="card left-top">
+      <div class="gall left-top">
         <img src="images/image_35cc63cc.jpg" alt="Fingerprint Sensor" />
         <h3>Fingerprint Lock</h3>
         <p>Unlocks in less than a second with just your touch.</p>
       </div>
 
-      <div class="card left-bottom">
+      <div class="gall left-bottom">
         <img src="images/image_9731fa03.jpg" alt="Built-in OLED Screen" />
         <h3>Built-in OLED Screen</h3>
         <p>Check your balance and expenses without opening your phone.</p>
@@ -67,13 +69,13 @@
 
       <div class="center-img"><img src="images/image_9731fa03.jpg" alt="Sable-X OLED Display"></div>
 
-      <div class="card right-top">
+      <div class="gall right-top">
         <img src="images/image_aa79d212.jpg" alt="Anti-Theft Alerts" />
         <h3>Anti-Theft Alerts</h3>
         <p>Sends an alert to your phone if you accidentally leave your wallet behind.</p>
       </div>
 
-      <div class="card right-bottom">
+      <div class="gall right-bottom">
         <img src="images/image_aa79d212.jpg" alt="Long Battery Life" />
         <h3>Long Battery Life</h3>
         <p>Lasts up to 30 days on a single USB-C charge.</p>
@@ -81,20 +83,69 @@
     </section>
 
     <h2 class="carousel-phrase">Catchy Phrase</h2>
-    <div class="carousel">
-      <div class="group">
-      <div class="scroll">1</div>
-      <div class="scroll">2</div>
-      <div class="scroll">3</div>
-      <div class="scroll">4</div>
-      <div class="scroll">5</div>
-      </div>
-      <div aria-hidden class="group">
-      <div class="scroll">1</div>
-      <div class="scroll">2</div>
-      <div class="scroll">3</div>
-      <div class="scroll">4</div>
-      <div class="scroll">5</div>
+    <div class="carousel swiper">
+      <div class="card-wrapper">
+        <ul class="card-list swiper-wrapper">
+          <li class="card-item swiper-slide">
+            <a href="#" class="card-link">
+              <img src="images/biometrics.jpg" alt="Biometrics" class="card-image">
+              <p class="badge biometrics">Biometrics</p>
+              <h2 class="card-title">Lorem ipsum dolor, 
+                sit amet consectetur adipisicing elit. 
+                Tempore cupiditate ad nesciunt illo labore 
+              </h2>
+              <button class="card-button material-symbols-outlined">arrow_forward</button>
+            </a>
+          </li>
+          <li class="card-item swiper-slide">
+            <a href="#" class="card-link">
+              <img src="images/detection.jpg" alt="Detection" class="card-image">
+              <p class="badge detection">Detection</p>
+              <h2 class="card-title">Lorem ipsum dolor, 
+                sit amet consectetur adipisicing elit. 
+                Tempore cupiditate ad nesciunt illo labore 
+              </h2>
+              <button class="card-button material-symbols-outlined">arrow_forward</button>
+            </a>
+          </li>
+          <li class="card-item swiper-slide">
+            <a href="#" class="card-link">
+              <img src="images/rfid.jpg" alt="RFID" class="card-image">
+              <p class="badge rfid">RFID</p>
+              <h2 class="card-title">Lorem ipsum dolor, 
+                sit amet consectetur adipisicing elit. 
+                Tempore cupiditate ad nesciunt illo labore 
+              </h2>
+              <button class="card-button material-symbols-outlined">arrow_forward</button>
+            </a>
+          </li>
+          <li class="card-item swiper-slide">
+            <a href="#" class="card-link">
+              <img src="images/tracking.jpg" alt="Tracking" class="card-image">
+              <p class="badge tracking">Tracking</p>
+              <h2 class="card-title">Lorem ipsum dolor, 
+                sit amet consectetur adipisicing elit. 
+                Tempore cupiditate ad nesciunt illo labore 
+              </h2>
+              <button class="card-button material-symbols-outlined">arrow_forward</button>
+            </a>
+          </li>
+          <li class="card-item swiper-slide">
+            <a href="#" class="card-link">
+              <img src="images/tamper.jpg" alt="Tamper" class="card-image">
+              <p class="badge tamper">Tamper</p>
+              <h2 class="card-title">Lorem ipsum dolor, 
+                sit amet consectetur adipisicing elit. 
+                Tempore cupiditate ad nesciunt illo labore 
+              </h2>
+              <button class="card-button material-symbols-outlined">arrow_forward</button>
+            </a>
+          </li>
+        </ul>
+
+        <div class="swiper-pagination"></div>
+        <div class="swiper-slide-button swiper-button-prev"></div>
+        <div class="swiper-slide-button swiper-button-next"></div>
       </div>
     </div>
 
@@ -144,6 +195,8 @@
 
     <p>footer</p>
   </footer>
-</body>
 
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
 </html>
